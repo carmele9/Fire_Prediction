@@ -1,0 +1,13 @@
+pandas
+numpy
+scikit-learn
+matplotlib
+seaborn
+plotly
+nbformat
+ipykernel
+streamlit
+xgboost
+kaleido
+sweetviz
+ipywidgets
